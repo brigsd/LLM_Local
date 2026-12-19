@@ -1,0 +1,21 @@
+# Pesos e modelos grandes
+models/
+*.gguf
+*.safetensors
+*.bin
+
+# Binários e ambientes virtuais / dados locais
+llama_cpp/
+tabbyAPI/
+open_webui/
+**/venv/
+**/__pycache__/
+*.pyc
+*.log
+*.db
+*.sqlite*
+
+# Arquivos temporários e segredos locais
+.webui_secret_key
+.DS_Store
+Thumbs.db
